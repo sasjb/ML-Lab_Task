@@ -1,0 +1,13 @@
+digraph {
+	node0 [label=Temperature]
+	node1 [label=Outlook]
+	node2 [label=Yes shape=box]
+	node1 -> node2 [label=cloudy]
+	node3 [label=Routine]
+	node4 [label=No shape=box]
+	node3 -> node4 [label=Indoor]
+	node5 [label=Yes shape=box]
+	node3 -> node5 [label=Outdoor]
+	node6 [label=No shape=box]
+	node0 -> node6 [label=warm]
+}
